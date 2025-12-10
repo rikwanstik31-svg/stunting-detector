@@ -1,0 +1,9 @@
+body{font-family:Arial;background:#f7fafc;margin:0}
+.container{max-width:600px;margin:20px auto;background:white;padding:20px;border-radius:10px}
+label{margin-top:10px;display:block}
+input,select{width:100%;padding:8px;margin-top:4px}
+button{margin-top:12px;padding:10px;border-radius:6px;cursor:pointer}
+.btn-primary{background:#4f46e5;color:white;border:0}
+.btn-secondary{background:white;border:1px solid #ccc}
+.result{margin-top:16px;padding:12px;background:#fff;border-left:4px solid #4f46e5}
+.note{margin-top:10px;padding:10px;background:#fffbeb;border:1px solid #fef3c7}
